@@ -1,0 +1,9 @@
+# Ignorar a pasta do ambiente virtual
+PROJECT_GRAFICS_TRADES/
+
+# Arquivos de cache do Python
+__pycache__/
+*.pyc
+
+# Arquivos de cache do VSCode
+.vscode/
